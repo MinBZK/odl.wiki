@@ -2,10 +2,10 @@
 
 # **Tabel: bronbestand_attribuut_meta**
 
-D3G, de Document Data Definition Generator maakt gebruik van een aantal conventies om op basis van allerlei informatie de dokumentatie op te bouwen en de SQL te genereren die de database opbouwt. Uitgangspunt is de tabelnaam, die in dit *geval bronbestand_attribuut_meta* is. Deze tabelnaam is uitgangspunt voor een aantal files die binnen `d3g` gebruikt worden.
+Het projekt odl maakt gebruik van een aantal conventies om op basis van allerlei informatie de dokumentatie op te bouwen en de SQL te genereren die de ODL opbouwt die weer door [DiDo](https://github.com/MinBZK/DiDo) wordt gebruikt om tabellen in op te slaan. Uitgangspunt is de tabelnaam, die in dit *geval bronbestand_attribuut_meta* is. Deze tabelnaam is uitgangspunt voor een aantal files die binnen DiDo gebruikt worden.
 
 ## .csv bestanden
-- bronbestand_attribuut_meta.csv - een .csb files die hieronder wordt gedokumenteerd. Deze bevat per attribuut in de tabel een rij in .csv formaat met definties. Bijvoorbeeld is het gegeven een persoonsgegeven of niet, wat is het datatype, enz. Deze beschrijvende informatie wordt weggeschreven naar een tabel met de naam (tabelnaam)_description, in dit voorbeeld *bronbestand_attribuut_meta_description*. 
+- bronbestand_attribuut_meta.csv - een .csv files die hieronder wordt beschreven. Deze bevat per attribuut in de tabel een rij in .csv formaat met definties. Bijvoorbeeld is het gegeven een persoonsgegeven of niet, wat is het datatype, enz. Deze beschrijvende informatie wordt weggeschreven naar een tabel met de naam (tabelnaam)_description, in dit voorbeeld *bronbestand_attribuut_meta_description*. 
 - bronbestand_attribuut_meta.meta.csv - bevat metainformatie over deze tabel; wordt weggeschreven naar de tabel *bronbestand_attribuut_meta_meta*.
 - bronbestand_attribuut_meta.data.csv - bevat de data voor de vulling van deze tabel; komt terecht in de tabel *bronbestand_attribuut_meta_data*.
 
