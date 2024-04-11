@@ -20,7 +20,7 @@
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-11-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -29,24 +29,26 @@ Alle toegestane levering_rapportageperiodes met voorbeelden
 
  | Kolomnaam  | Code attribuut sleutel  | Code attribuut  | Code bronbestand  | Leverancier kolomnaam  | Leverancier kolomtype  | Leverancier info 1  | Leverancier info 2  | Datatype  | Keytype  | Constraints  | Domein  | Verstek  | Positie  | Avg classificatie  | Veiligheid classificatie  | Gebruiker info 1  | Gebruiker info 2  | Gebruiker info 3  | Kolom expiratie datum  | Attribuut datum begin  | Attribuut datum einde  | Beschrijving  |
  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  |
-| jaarlijks | ODLRP001 | 001 | ODLRP | (dido generated) | J |  |  | text |  |  |  |  | 1 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Jaarlijkse levering, voorbeeld: 2019-J | 
-| halfjaarlijks | ODLRP002 | 002 | ODLRP | (dido generated) | H |  |  | text |  |  | 1:2 |  | 2 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Halfjaarlijkse levering, voorbeeld: 2012-H2 | 
-| kwartaallijks | ODLRP003 | 003 | ODLRP | (dido generated) | Q |  |  | text |  |  | 1:4 |  | 3 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Kwartaallijkse levering, voorbeeld: 2025-Q3 | 
-| maandelijks | ODLRP004 | 004 | ODLRP | (dido generated) | M |  |  | text |  |  | 1:12 |  | 4 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Maandelijkse levering, voorbeeld: 1995-M7 | 
-| wekelijks | ODLRP005 | 005 | ODLRP | (dido generated) | W |  |  | text |  |  | 1:52 |  | 5 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Wekelijkse levering, voorbeeld: 2008-W26 | 
-| dagelijks | ODLRP006 | 006 | ODLRP | (dido generated) | D |  |  | text |  |  | 1:366 |  | 6 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Dagelijkse levering, voorbeeld: 2020-D189 | 
-| anders | ODLRP007 | 007 | ODLRP | (dido generated) | A |  |  | text |  |  |  |  | 7 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Anders, A gevolgd door een zelf gekozen nummer, voorbeeld: 2018-A4876, geen puntkomma's | 
-| initieel | ODLRP008 | 008 | ODLRP | (dido generated) | I |  |  | text |  |  |  |  | 8 |  |  |  |  |  |  | 2023-11-01 | 9999-12-31 | Initieel, de eerste levering, mag maar een keer voorkomen, I niet gevolgd door zelf gekozen nummer | 
+| jaarlijks | ODLRP001 | 001 | ODLRP | (dido generated) | J |  |  | text |  |  |  |  | 1 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Jaarlijkse levering, voorbeeld: 2019-J | 
+| halfjaarlijks | ODLRP002 | 002 | ODLRP | (dido generated) | H |  |  | text |  |  | 1:2 |  | 2 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Halfjaarlijkse levering, voorbeeld: 2012-H2 | 
+| kwartaallijks | ODLRP003 | 003 | ODLRP | (dido generated) | Q |  |  | text |  |  | 1:4 |  | 3 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Kwartaallijkse levering, voorbeeld: 2025-Q3 | 
+| maandelijks | ODLRP004 | 004 | ODLRP | (dido generated) | M |  |  | text |  |  | 1:12 |  | 4 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Maandelijkse levering, voorbeeld: 1995-M7 | 
+| wekelijks | ODLRP005 | 005 | ODLRP | (dido generated) | W |  |  | text |  |  | 1:52 |  | 5 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Wekelijkse levering, voorbeeld: 2008-W26 | 
+| dagelijks | ODLRP006 | 006 | ODLRP | (dido generated) | D |  |  | text |  |  | 1:366 |  | 6 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Dagelijkse levering, voorbeeld: 2020-D189 | 
+| anders | ODLRP007 | 007 | ODLRP | (dido generated) | A |  |  | text |  |  |  |  | 7 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Anders, A gevolgd door een zelf gekozen nummer, voorbeeld: 2018-A4876, geen puntkomma's | 
+| initieel | ODLRP008 | 008 | ODLRP | (dido generated) | I |  |  | text |  |  |  |  | 8 | 1 | 1 |  |  |  |  | 2023-11-01 | 9999-12-31 | Initieel, de eerste levering, mag maar een keer voorkomen, I niet gevolgd door zelf gekozen nummer | 
 
 
 # **Tabel: bronbestand_attribuut_meta**
 
-D3G, de Document Data Definition Generator maakt gebruik van een aantal conventies om op basis van allerlei informatie de dokumentatie op te bouwen en de SQL te genereren die de database opbouwt. Uitgangspunt is de tabelnaam, die in dit *geval bronbestand_attribuut_meta* is. Deze tabelnaam is uitgangspunt voor een aantal files die binnen `d3g` gebruikt worden.
+DiDo, de Document Data Definition Generator maakt gebruik van een aantal conventies om op basis van allerlei informatie de dokumentatie op te bouwen en de SQL te genereren die de database opbouwt. Uitgangspunt is de tabelnaam, die in dit *geval bronbestand_attribuut_meta* is. Deze tabelnaam is uitgangspunt voor een aantal files die binnen `DiDo` gebruikt worden.
 
 ## .csv bestanden
-- bronbestand_attribuut_meta.csv - een .csb files die hieronder wordt gedokumenteerd. Deze bevat per attribuut in de tabel een rij in .csv formaat met definties. Bijvoorbeeld is het gegeven een persoonsgegeven of niet, wat is het datatype, enz. Deze beschrijvende informatie wordt weggeschreven naar een tabel met de naam (tabelnaam)_description, in dit voorbeeld *bronbestand_attribuut_meta_description*. 
+- bronbestand_attribuut_meta.csv - een .csb files die hieronder wordt gedokumenteerd. Deze bevat per attribuut in de tabel een rij in .csv formaat met definties. Bijvoorbeeld is het gegeven een persoonsgegeven of niet, wat is het datatype, enz. Deze beschrijvende informatie wordt weggeschreven naar een tabel met de naam (tabelnaam)_description, in dit voorbeeld *bronbestand_attribuut_meta_description*.
 - bronbestand_attribuut_meta.meta.csv - bevat metainformatie over deze tabel; wordt weggeschreven naar de tabel *bronbestand_attribuut_meta_meta*.
-- bronbestand_attribuut_meta.data.csv - bevat de data voor de vulling van deze tabel; komt terecht in de tabel *bronbestand_attribuut_meta_data*.
+- bronbestand_attribuDaarnaast dokumenteert DiDo de gegevens:
+-
+ut_meta.data.csv - bevat de data voor de vulling van deze tabel; komt terecht in de tabel *bronbestand_attribuut_meta_data*.
 
 ## .md bestanden
 De .csv bestanden worden ook gebruikt om tabellen te genereren voor dokumentatie. Deze dokumentatie geeft analisten antwoord op vragen als uit welke tabel moet ik mijn gegevens ophalen, wat is het datatype en wat betekenen die kolommen? Deze tabellen zijnh hieronder te bewonderen. De dokumentatie wordt gegenereerd in het markdown formaat. Een eenvoudige manier om snel nette tekst te genereren. Per tabel kunnen twee .md files (markdown) files worden gegenereerd:
@@ -54,7 +56,7 @@ De .csv bestanden worden ook gebruikt om tabellen te genereren voor dokumentatie
 bronbestand_attribuut_meta.suffix.md - tekst die aan het eind van de tabel wordt geplakt. Nuttig voor voorbeelden en dergelijke.
 
 ## Plaats van de bestanden
-D3G kent twee directories: de `root_dir` waar al je relevante bestanden staan: src, data, maar ook schemas en docs. De `root_dir` is onderdeel van je gitlab project. Omdat de .csv bestanden van de schemas relevante informatie bevatten wordt sterk aangeraden deze mee te laten tracken met de rest van je informatie, ondanks dat het .csv bestanden zijn.
+DiDo kent twee directories: de `root_dir` waar al je relevante bestanden staan: src, data, maar ook schemas en docs. De `root_dir` is onderdeel van je gitlab project. Omdat de .csv bestanden van de schemas relevante informatie bevatten wordt sterk aangeraden deze mee te laten tracken met de rest van je informatie, ondanks dat het .csv bestanden zijn.
 
 De benodigde bestanden worden uit `rootdir` ingelezen, bewerkt en vervolgens weggeschreven naar `workdir`. Beide directories specificeer je in de `config.yaml` file. De .csv bestanbden specificeer je in `schemas/odl` van de `rootdir`. Idem voor de dokumentatie.
 
@@ -116,7 +118,7 @@ COLUMNS: []
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -150,7 +152,7 @@ Iedere rij in deze tabel bevat een beschrijving van de kolom die in de tabel wor
 | beschrijving | ODLATR023 | 023 | ODLATR |  | text |  |  | text |  | NOT NULL |  |  | 23 | 1 | 1 |  |  |  | 9999-12-31 | 2023-06-01 | 9999-12-31 | Uitgebreide beschrijving van de kolom. | 
 
 
-Een .suffix.nd bestand als voorbeeld.
+Hieronder volgen de tabellen met "hulp" informatie. Deze worden gebruikt om zaken op te slaan als datakwaliteit, leveringen, meta-informatie en dergelijke.
 
 # **Tabel: bronbestand_attribuut_extra**
 
@@ -172,7 +174,7 @@ Een .suffix.nd bestand als voorbeeld.
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -203,13 +205,13 @@ Extra attributen die moeten worden toegevoegd aan een data tabel wanneer deze wo
 | Bronbestand decimaal | . |
 | Bronbestand frequentielevering | A |
 | Bronbestand aantal attributen | 23 |
-| Bronbestand gemiddeld aantal records | 16 |
+| Bronbestand gemiddeld aantal records | 29 |
 | Bronbestand voorlooprecord | 0 |
 | Bronbestand sluitrecord | 0 |
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -220,20 +222,41 @@ Tabel met metagegevens over de tabel metagegevens
  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  | -----  |
 | code_bronbestand_sleutel | ODLMETA001 | 001 | ODLMETA |  | alfanumeriek |  |  | text | PK | NOT NULL |  |  | 1 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Unieke sleutel van de entiteit. Dit is volgens conventie de code van het bronbestand en een volgnummer | 
 | code_bronbestand | ODLMETA002 | 002 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 2 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Unieke code voor identificatie van bronbestanden (BGFMHLWD: Bezettinggraad data van FMH voor locatie Leeuwarden). | 
-| bronbestand_beschrijving | ODLMETA003 | 003 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 3 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Beschrijving van het bronbestand | 
-| bronbestand_naamconventie | ODLMETA004 | 004 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 4 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De standaard opbouw van de naam van het bronbestand | 
-| bronbestand_leverancier | ODLMETA005 | 005 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 5 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Omschrijving van de authentieke leverancier/registratie van de brondata | 
-| bronbestand_formaat | ODLMETA006 | 006 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 6 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Beschrijving van het formaat van het bronbestand (bv csv met puntkomma als seperator) | 
-| bronbestand_decimaal | ODLMETA007 | 007 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 7 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Decimale teken dat wordt gebruikt bij de aangeleverde tabellen (komma of punt of iets anders) | 
-| bronbestand_frequentielevering | ODLMETA008 | 008 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 8 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De frequentie waarmee de beonbestanden worden geleverd (Jaar Halfjaar Quartaal Maand Week Dag of Anders) | 
-| bronbestand_aantal_attributen | ODLMETA009 | 009 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 9 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het aantal attributen in het bronbestand | 
-| bronbestand_gemiddeld_aantal_records | ODLMETA010 | 010 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 10 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het gemiddeld aantal te verwachten records in de levering | 
-| bronbestand_voorlooprecord | ODLMETA011 | 011 | ODLMETA |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 11 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Aanduiding of het bronbestand een voorlooprecord heeft | 
-| bronbestand_sluitrecord | ODLMETA012 | 012 | ODLMETA |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 12 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Aanduiding of het bronbestand een sluitrecord heeft | 
-| bronbestand_expiratie_datum | ODLMETA013 | 013 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 13 | 1 | 1 |  |  |  | 9999-12-31 | 2023-10-20 | 9999-12-31 | Datum waarop de tabel niet meer gebruikt mag worden. Het is aan de gebruiker om hierop te controleren. | 
-| bronbestand_datum_begin | ODLMETA014 | 014 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 14 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Begindatum waarop de bronbestand wordt geleverd met bovenstaande kenmerken | 
-| bronbestand_datum_einde | ODLMETA015 | 015 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 15 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De laatste datum waarop de bronbestand wordt geleverd met bovenstaande kenmerken | 
-| sysdatum | ODLMETA016 | 016 | ODLMETA |  | datum |  |  | timestamp |  | NOT NULL |  |  | 16 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Datum inlezen data | 
+| created_by | ODLMETA003 | 003 | ODLMETA |  | alfanumeriek |  |  | text |  |  |  |  | 3 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Gberuikersnaam van de gebruiker die de tabel aanmaakte | 
+| bronbestand_beschrijving | ODLMETA004 | 004 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 4 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Beschrijving van het bronbestand | 
+| bronbestand_naamconventie | ODLMETA005 | 005 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 5 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De standaard opbouw van de naam van het bronbestand | 
+| bronbestand_leverancier | ODLMETA006 | 006 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 6 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Omschrijving van de authentieke leverancier/registratie van de brondata | 
+| bronbestand_formaat | ODLMETA007 | 007 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 7 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Beschrijving van het formaat van het bronbestand (bv csv met puntkomma als seperator) | 
+| bronbestand_decimaal | ODLMETA008 | 008 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 8 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Decimale teken dat wordt gebruikt bij de aangeleverde tabellen (komma of punt of iets anders) | 
+| bronbestand_frequentielevering | ODLMETA009 | 009 | ODLMETA |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 9 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De frequentie waarmee de beonbestanden worden geleverd (Jaar Halfjaar Quartaal Maand Week Dag of Anders) | 
+| bronbestand_aantal_attributen | ODLMETA010 | 010 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 10 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het aantal attributen in het bronbestand | 
+| bronbestand_gemiddeld_aantal_records | ODLMETA011 | 011 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 11 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het gemiddeld aantal te verwachten records in de levering | 
+| bronbestand_voorlooprecord | ODLMETA012 | 012 | ODLMETA |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 12 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Aanduiding of het bronbestand een voorlooprecord heeft | 
+| bronbestand_sluitrecord | ODLMETA013 | 013 | ODLMETA |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 13 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Aanduiding of het bronbestand een sluitrecord heeft | 
+| bronbestand_expiratie_datum | ODLMETA014 | 014 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 14 | 1 | 1 |  |  |  | 9999-12-31 | 2023-10-20 | 9999-12-31 | Datum waarop de tabel niet meer gebruikt mag worden. Het is aan de gebruiker om hierop te controleren. | 
+| bronbestand_datum_begin | ODLMETA015 | 015 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 15 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Begindatum waarop de bronbestand wordt geleverd met bovenstaande kenmerken | 
+| bronbestand_datum_einde | ODLMETA016 | 016 | ODLMETA |  | datum |  |  | date |  | NOT NULL |  |  | 16 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De laatste datum waarop de bronbestand wordt geleverd met bovenstaande kenmerken | 
+| odl_version_major | ODLMETA017 | 017 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 17 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Major version of ODL definition, manually changed. Criterion is change number, meaning or type of columns | 
+| odl_version_major_date | ODLMETA018 | 018 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 18 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Major ODL version change | 
+| odl_version_minor | ODLMETA019 | 019 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 19 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Minor version of ODL definition, automatically incremented when running odl-creator, reset at major version change | 
+| odl_version_minor_date | ODLMETA020 | 020 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 20 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Minor ODL version change | 
+| odl_version_patch | ODLMETA021 | 021 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 21 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Build version of ODL definition, automatically incremented when running odl-creator | 
+| odl_version_patch_date | ODLMETA022 | 022 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 22 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Patch ODL version change | 
+| dido_version_major | ODLMETA023 | 023 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 23 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Major version of DiDo, manually changed at major change of DiDo | 
+| dido_version_major_date | ODLMETA024 | 024 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 24 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Major DiDo version change | 
+| dido_version_minor | ODLMETA025 | 025 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 25 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Minor version of DiDo, automatically incremented when running odl-creator, reset to zero at major version change | 
+| dido_version_minor_date | ODLMETA026 | 026 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 26 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Minor DiDo version change | 
+| dido_version_patch | ODLMETA027 | 027 | ODLMETA |  | integer |  |  | integer |  | NOT NULL |  |  | 27 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Build version of DiDo, automatically incremented when running odl-creator | 
+| dido_version_patch_date | ODLMETA028 | 028 | ODLMETA |  | integer |  |  | timestamp |  | NOT NULL |  |  | 28 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | date of Patch DiDo version change | 
+| sysdatum | ODLMETA029 | 029 | ODLMETA |  | datum |  |  | timestamp |  |  |  |  | 29 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Datum inlezen data | 
+
+
+
+## Data
+
+ | code_bronbestand_sleutel  | code_bronbestand  | created_by  | bronbestand_beschrijving  | bronbestand_naamconventie  | bronbestand_leverancier  | bronbestand_formaat  | bronbestand_decimaal  | bronbestand_frequentielevering  | bronbestand_aantal_attributen  | bronbestand_gemiddeld_aantal_records  | bronbestand_voorlooprecord  | bronbestand_sluitrecord  | bronbestand_expiratie_datum  | bronbestand_datum begin  | bronbestand_datum_einde  | odl_version_major  | odl_version_major_date  | odl_version_minor  | odl_version_minor_date  | odl_version_patch  | odl_version_patch_date  | dido_version_major  | dido_version_major_date  | dido_version_minor  | dido_version_minor_date  | dido_version_patch  | dido_version_patch_date  | Sysdatum  | 
+ | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | -------  | ------- | 
+ |   | ODLMETA | arnoldreinders | Tabel met initiele metagegevens over de tabel metagegevens | ODLMETA | Team DWH | csv | . | A | 9 | 14 | 0 | 0 | 9999-12-31 | 2023-06-01 | 9999-12-31 | 0 | 2024-01-01 09:00:00 | 1 | 2024-01-01 09:00:00 | 0 | 2024-01-01 09:00:00 | 0 | 2024-01-01 09:00:00 | 7 | 2024-01-01 09:00:00 | 0 | 2024-01-01 09:00:00 | 2024-04-11 14:31:03 | 
 
 
 # **Tabel: bronbestand_datakwaliteit_feit**
@@ -256,7 +279,7 @@ Tabel met metagegevens over de tabel metagegevens
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -295,7 +318,7 @@ Datakwaliteitscore per bronbestand, voor een specifieke levering per record en a
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -316,18 +339,18 @@ Tabel met codes omtrent de datakwaliteit
 
  | code_datakwaliteit  | datakwaliteit_omschrijving  | datakwaliteit_datum_begin  | datakwaliteit_datum_einde  | sysdatum  | 
  | -------  | -------  | -------  | -------  | ------- | 
- | -3 | Data controle is bewust uitgezet - Geen controles plaatsgevonden | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | -2 | Tabel - Tabel wordt niet gecontroleerd | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | -1 | Ok - Alle ingelezen waardes zijn valide | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 0 | Valide waarde | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 1 | Domein - Waarde niet in lijst | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 2 | Constraint - Geen waarde, wel verplicht | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 3 | Domein - Waarde ligt niet tussen minimum en maximum | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 4 | Bereik - Waarde buiten bereik | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 5 | Onwaarschijnlijk - Waarde niet waarschijnlijk | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 6 | Datatype - Waarde geen geaccepteerd datatype | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 7 | Formaat - Waarde geen juist formaat | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
- | 8 | Domein - Waarde voldoet niet aan reguliere expressie | 1970-12-31 | 9999-12-31 | 2024-03-13 21:38:44 | 
+ | -3 | Data controle is bewust uitgezet - Geen controles plaatsgevonden | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:04 | 
+ | -2 | Tabel - Tabel wordt niet gecontroleerd | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | -1 | Ok - Alle ingelezen waardes zijn valide | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 0 | Valide waarde | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 1 | Domein - Waarde niet in lijst | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 2 | Constraint - Geen waarde, wel verplicht | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 3 | Domein - Waarde ligt niet tussen minimum en maximum | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 4 | Bereik - Waarde buiten bereik | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 5 | Onwaarschijnlijk - Waarde niet waarschijnlijk | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 6 | Datatype - Waarde geen geaccepteerd datatype | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 7 | Formaat - Waarde geen juist formaat | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
+ | 8 | Domein - Waarde voldoet niet aan reguliere expressie | 1970-12-31 | 9999-12-31 | 2024-04-11 14:31:02 | 
 
 
 # **Tabel: bronbestand_levering_feit**
@@ -344,13 +367,13 @@ Tabel met codes omtrent de datakwaliteit
 | Bronbestand decimaal | . |
 | Bronbestand frequentielevering | A |
 | Bronbestand aantal attributen | 23 |
-| Bronbestand gemiddeld aantal records | 11 |
+| Bronbestand gemiddeld aantal records | 12 |
 | Bronbestand voorlooprecord | 0 |
 | Bronbestand sluitrecord | 0 |
 | Bronbestand expiratie datum | 9999-12-31 |
 | Bronbestand datum begin | 2023-06-01 |
 | Bronbestand datum einde | 9999-12-31 |
-| Sysdatum | 2024-03-13 21-38-03/13/24 |
+| Sysdatum | 2024-04-11 14:31:04 |
 
 
 ## Databeschrijving
@@ -362,13 +385,14 @@ Gegevens over iedere levering van het bronbestand
 | levering_rapportageperiode_volgnummer | ODLLF001 | 001 | ODLLF |  | numeriek |  |  | integer | PK | NOT NULL |  |  | 1 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Uniek nummer voor dit record in de tabel | 
 | levering_rapportageperiode | ODLLF002 | 002 | ODLLF |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 2 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Unieke beschrijving van de boekings/rapportageperiode (WWYYYY(342023)/MMYYYY(112023)/QQYYYYY(022023)/YYYYYY(232023)) | 
 | code_bronbestand | ODLLF003 | 003 | ODLLF |  | alfanumeriek |  |  | text |  | NOT NULL |  |  | 3 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Unieke code voor identificatie van bronbestanden (BGFMHLWD: Bezettinggraad data van FMH voor locatie Leeuwarden). | 
-| levering_leveringsdatum | ODLLF004 | 004 | ODLLF |  | datum |  |  | date |  | NOT NULL |  |  | 4 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De datum waarop de levering is ontvangen in de staging area | 
-| levering_goed_voor_verwerking | ODLLF005 | 005 | ODLLF |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 5 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Indicatie of de levering geschikt is voor verwerking richting Operationele Data-laag | 
-| levering_reden_niet_verwerken | ODLLF006 | 006 | ODLLF |  | alfanumeriek |  |  | text |  |  |  |  | 6 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Omschrijving waarom de levering niet geschikt is voor verwerking richting Operationele Data-laag | 
-| levering_verwerkingsdatum | ODLLF007 | 007 | ODLLF |  | datum |  |  | date |  |  |  |  | 7 | 1 | 1 | 9999-12-31 |  |  |  | 2023-05-10 | 9999-12-31 | Datum waarop de levering is verwerkt in de Operationele Data-laag | 
-| levering_aantal_records | ODLLF008 | 008 | ODLLF |  | integer |  |  | integer |  | NOT NULL |  |  | 8 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het aantal records dat is geleverd in het bronbestand en is verwerkt in de Operationela Data-laag | 
-| config_file | ODLLF009 | 009 | ODLLF |  | text |  |  | text |  | NOT NULL |  |  | 9 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De configfile die is gebruikt bij het inlezen van deze levering | 
-| data_filenaam | ODLLF010 | 010 | ODLLF |  | text |  |  | text |  | NOT NULL |  |  | 10 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Naam van de datafile van deze levering | 
-| sysdatum | ODLLF011 | 011 | ODLLF |  | datum |  |  | timestamp |  | NOT NULL |  |  | 11 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Datum inlezen data | 
+| created_by | ODLLF004 | 004 | ODLLF |  | alfanumeriek |  |  | text |  |  |  |  | 4 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Naam van de gebruiker die de levering aanmaakte | 
+| levering_leveringsdatum | ODLLF005 | 005 | ODLLF |  | datum |  |  | date |  | NOT NULL |  |  | 5 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De datum waarop de levering is ontvangen in de staging area | 
+| levering_goed_voor_verwerking | ODLLF006 | 006 | ODLLF |  | waar/niet waar |  |  | boolean |  | NOT NULL |  |  | 6 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Indicatie of de levering geschikt is voor verwerking richting Operationele Data-laag | 
+| levering_reden_niet_verwerken | ODLLF007 | 007 | ODLLF |  | alfanumeriek |  |  | text |  |  |  |  | 7 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Omschrijving waarom de levering niet geschikt is voor verwerking richting Operationele Data-laag | 
+| levering_verwerkingsdatum | ODLLF008 | 008 | ODLLF |  | datum |  |  | date |  |  |  |  | 8 | 1 | 1 | 9999-12-31 |  |  |  | 2023-05-10 | 9999-12-31 | Datum waarop de levering is verwerkt in de Operationele Data-laag | 
+| levering_aantal_records | ODLLF009 | 009 | ODLLF |  | integer |  |  | integer |  | NOT NULL |  |  | 9 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Het aantal records dat is geleverd in het bronbestand en is verwerkt in de Operationela Data-laag | 
+| config_file | ODLLF010 | 010 | ODLLF |  | text |  |  | text |  | NOT NULL |  |  | 10 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | De configfile die is gebruikt bij het inlezen van deze levering | 
+| data_filenaam | ODLLF011 | 011 | ODLLF |  | text |  |  | text |  | NOT NULL |  |  | 11 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Naam van de datafile van deze levering | 
+| sysdatum | ODLLF012 | 012 | ODLLF |  | datum |  |  | timestamp |  | NOT NULL |  |  | 12 | 1 | 1 |  |  |  | 9999-12-31 | 2023-05-10 | 9999-12-31 | Datum inlezen data | 
 
 
