@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 Het projekt odl maakt gebruik van een aantal conventies om op basis van allerlei informatie de dokumentatie op te bouwen en de SQL te genereren die de ODL opbouwt die weer door [DiDo](https://github.com/MinBZK/DiDo) wordt gebruikt om tabellen in op te slaan. Het projekt gebruikt schema's die zijn opgeslagen in .csv bestanden om de tabellen te beschrijven en dokumentatie in .csv en markdown formaat om dokumentatie over de tabellen en de database te genereren. Een beschrijving is te vinden in het [logisch model](<Logisch model>).
 
 # Data
